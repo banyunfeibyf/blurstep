@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BlurStep — Privacy Policy (Zero-Cloud)</title>
+<link rel="canonical" href="https://banyunfeibyf.github.io/blurstep/privacy.html"/>
+<style>
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.65; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 28px; margin-bottom: 6px; }
+  h2 { font-size: 18px; margin-top: 28px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+  .pill { display: inline-block; background: #d1fae5; color: #065f46; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 16px; }
+  code { background: #e2e8f0; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+  a { color: #4f46e5; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="./index.html">&larr; Back to BlurStep</a></p>
+  <span class="pill">0 KB Sent to Cloud</span>
+  <h1>BlurStep Privacy Policy</h1>
+  <p><strong>Last updated:</strong> December 28, 2026</p>
+  <h2>1. Zero-Cloud Guarantee</h2>
+  <p>BlurStep processes 100% of recorded workflow data, screenshots, DOM elements, and PII redaction locally inside your browser. Zero bytes are uploaded to external servers. We operate no cloud database, no telemetry, no analytics, and no user accounts.</p>
+  <h2>2. Burn-on-Capture Redaction (Fail-Closed)</h2>
+  <p>Before saving any screenshot to local browser storage (<code>IndexedDB</code>), BlurStep scans the visible DOM (including open Shadow DOM and rich-text editors) for sensitive fields and permanently flattens frosted glass blur onto image pixels via <code>OffscreenCanvas</code>. Original unredacted frames are discarded immediately. If auto-blur scanning encounters an error, BlurStep fails closed and withholds the screenshot instead of storing unredacted data.</p>
+  <h2>3. Optional Loopback Local AI</h2>
+  <p>Only when explicitly triggered by the user, optional AI refinement communicates strictly with Chrome's built-in Gemini Nano API, browser-local WebGPU models, or a loopback server running on your own device (<code>127.0.0.1</code> / <code>localhost</code>: Ollama, LM Studio, or MLX).</p>
+  <h2>4. Permissions &amp; Deletion</h2>
+  <p>BlurStep requests minimal static permissions (no mandatory <code>&lt;all_urls&gt;</code> install warning). Cross-page auto-recording is strictly opt-in. Click <strong>Delete all local guides</strong> in the Editor at any time to permanently erase all local sessions.</p>
+  <h2>5. Contact &amp; Feedback</h2>
+  <p>Questions, bug reports, or privacy inquiries: <a href="mailto:ddun2904@gmail.com">ddun2904@gmail.com</a>.</p>
+</main>
+</body>
+</html>
