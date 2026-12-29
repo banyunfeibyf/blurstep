@@ -4,6 +4,7 @@
 
 ## Key Facts (Verified)
 - **Website:** https://banyunfeibyf.github.io/blurstep/
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/ddehpllllchmgpcjckilhdnmlbhnajih
 - **Privacy Policy:** https://banyunfeibyf.github.io/blurstep/privacy.html
 - **Category:** Chrome Browser Extension (Manifest V3) / SOP Documentation / Privacy Tool
 - **Data Uploaded to Cloud:** 0 KB. No cloud servers, no user accounts, no telemetry, no analytics.
